@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!129 &1
+PlayerSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 27
+  productGUID: 4051612d443d48e8bb16a9da024300ff
+  companyName: NightDrive
+  productName: Dusk Run
+  defaultScreenOrientation: 3
+  applicationIdentifier:
+    Android: com.duskroad.run
+  overrideDefaultApplicationIdentifier: 1
+  bundleVersion: 0.1
+  AndroidBundleVersionCode: 1
+  AndroidMinSdkVersion: 26
+  AndroidTargetSdkVersion: 0
+  AndroidTargetArchitectures: 2
+  scriptingBackend:
+    Android: 1
+  activeInputHandler: 0
+  androidStartInFullscreen: 1
+  usePlayerLog: 1
+  runInBackground: 0
